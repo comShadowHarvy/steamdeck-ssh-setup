@@ -22,10 +22,12 @@ This script automatically:
 
 1. **Download the script** to your Steam Deck:
    ```bash
-   # If you have git:
-   git clone [your-repo-url]
+   # Clone the repository:
+   git clone https://github.com/comShadowHarvy/steamdeck-ssh-setup.git
+   cd steamdeck-ssh-setup
    
-   # Or copy the setup_steamdeck_ssh.sh file manually
+   # Or download just the script:
+   wget https://raw.githubusercontent.com/comShadowHarvy/steamdeck-ssh-setup/main/setup_steamdeck_ssh.sh
    ```
 
 2. **Make it executable**:
